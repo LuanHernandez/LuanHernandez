@@ -82,6 +82,14 @@ Desenvolvido utilizando Laravel 12, PHP, PostgreSQL, JavaScript, Tailwind CSS, V
 
 [🔗 Acessar repositório](https://github.com/LuanHernandez/tour-turismo)
 
+### Catálogo de Veículos
+
+Sistema de gerenciamento de veículos por interface de linha de comando (CLI), com operações CRUD, persistência de dados em arquivos locais, relatórios e geração automática de catálogo web.
+
+Desenvolvido utilizando JavaScript, Node.js, HTML5, CSS3 e NPM.
+
+🔗 [Acessar repositório](https://github.com/LuanHernandez/catalogo-veiculos)
+
 ---
 
 ## 🎯 Objetivos profissionais
