@@ -92,6 +92,16 @@ Desenvolvido utilizando JavaScript, Node.js, HTML5, CSS3 e NPM.
 
 ---
 
+### Catálogo de Veículos
+
+Sistema de gerenciamento de veículos com interface de linha de comando (CLI), operações CRUD, persistência de dados em arquivos locais e geração automática de catálogo web.
+
+Desenvolvido utilizando JavaScript, Node.js, HTML5, CSS3 e NPM.
+
+🔗 [Acessar repositório](https://github.com/LuanHernandez/catalogo-veiculos)
+
+🌐 [Visualizar demonstração online](https://luanhernandez.github.io/catalogo-veiculos/veiculos.html)
+
 ## 🎯 Objetivos profissionais
 
 Busco desenvolver minha carreira na área de Tecnologia da Informação, aprofundando meus conhecimentos em Engenharia de Software, Banco de Dados, Infraestrutura e Inteligência Artificial.
